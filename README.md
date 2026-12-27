@@ -10,7 +10,7 @@
 
 ## 下载安装
 
-1. 在本仓库的 [Releases](https://github.com/18159761776/weyou-bulk-sender/releases/latest) 下载 `微友群发助手_v1.2.1_客户交付包.zip`（安装包 + 使用说明，约 85 MB）。
+1. 在本仓库的 [Releases](https://github.com/18159761776/weyou-bulk-sender/releases/latest) 下载 `weyou-bulk-sender_v1.2.1.zip`（安装包 + 使用说明，约 85 MB；解压后的文件保留原中文名）。
 2. 解压后运行安装程序，按向导完成安装。
 3. 首次启动会显示「授权激活」窗口与这台电脑的机器码 `M-XXXX-XXXX-XXXX-XXXX`。
 4. 获取授权：**抖音搜索「AI员工上岗记」**，私信或在该产品宣传片下评论 **「群发」**，把机器码发给销售方签发授权码（同一台电脑切换多个微信号不限制数量）。
@@ -47,7 +47,7 @@
 
 ## 安装包校验
 
-`微友群发助手_v1.2.1_客户交付包.zip`
+`weyou-bulk-sender_v1.2.1.zip`（安装包内容与交付版一致）
 
 SHA-256：`4F72BAA3F0AF0D94B56389431B681AF5F8BCB7D5D8EA200D898615658F926B38`
 
